@@ -116,3 +116,21 @@ the profile should load without the password field.
 Request → Helmet → CORS → JSON Parsing → Validation → Authentication when required → Route → MongoDB → Central Error Handler → Response
 
 This is an instructional security demo, not a complete production-security architecture.
+
+## create a new repository on the command line
+
+```text
+echo "# WEBD-172---Homework-12---Harden---Authentication-API" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/johnnysanteshulbe/WEBD-172---Homework-12---Harden---Authentication-API.git
+git push -u origin main
+```
+
+## GitHub repository URL
+
+```text
+https://github.com/johnnysanteshulbe/WEBD-172---Homework-12---Harden---Authentication-API
+```

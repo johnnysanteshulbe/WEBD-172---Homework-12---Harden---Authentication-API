@@ -123,7 +123,7 @@ This is an instructional security demo, not a complete production-security archi
 echo "# WEBD-172---Homework-12---Harden---Authentication-API" >> README.md
 git init
 git add README.md
-git commit -m "first commit"
+git commit -m "Security Pipeline"
 git branch -M main
 git remote add origin https://github.com/johnnysanteshulbe/WEBD-172---Homework-12---Harden---Authentication-API.git
 git push -u origin main
